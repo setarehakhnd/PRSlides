@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11111a">
+<title>رتبه‌بندی گره‌ها در شبکه‌های پیچیده | ارائه</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">PR</span><div><strong>رتبه‌بندی گره‌ها در شبکه‌های پیچیده</strong><small>بر اساس ولگشت · ارائه دانشگاهی</small></div></div>
+  <div class="top-actions"><span id="counter">۱ / ۴۴</span><button id="overviewBtn" title="نمای کلی اسلایدها" aria-label="نمای کلی"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></button><button id="fullBtn" title="تمام‌صفحه" aria-label="تمام‌صفحه"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/></svg></button></div>
+</header>
+<main>
+  <div class="stage" id="stage">
+    <button class="side prev" id="prev" aria-label="اسلاید قبلی"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+    <figure class="slide-frame"><img id="slideImage" src="slides/slide-01.jpg" alt="اسلاید ۱ از ارائه" draggable="false"><figcaption id="slideCaption" class="sr-only"></figcaption></figure>
+    <button class="side next" id="next" aria-label="اسلاید بعدی"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+  <section class="controls">
+    <div class="progress-line"><div id="progress"></div></div>
+    <div class="control-row">
+      <button class="text-btn" id="first">ابتدا</button>
+      <div class="nav-cluster"><button class="nav-btn" id="prev2" aria-label="قبلی">‹</button><span id="number">۰۱</span><button class="nav-btn" id="next2" aria-label="بعدی">›</button></div>
+      <button class="text-btn" id="last">پایان</button>
+    </div>
+    <div class="hint">برای جابه‌جایی از کلیدهای جهت‌دار صفحه‌کلید استفاده کنید</div>
+  </section>
+</main>
+<div class="overlay" id="overlay" aria-hidden="true"><div class="overview-panel"><div class="overview-head"><div><strong>نمای کلی</strong><small>برای رفتن به اسلاید موردنظر انتخاب کنید</small></div><button id="closeOverview" aria-label="بستن">×</button></div><div class="thumb-grid" id="thumbGrid"></div></div></div>
+<script src="slides-data.js"></script>
+<script src="app.js"></script>
+</body></html>
