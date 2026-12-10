@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160d2e">
+<title>رتبه‌بندی گره‌ها در شبکه‌های پیچیده</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">PR</span><span>ارائه‌ی علمی · شبکه‌های پیچیده</span></div>
+  <div class="top-actions"><span id="counter">01 / 44</span><button id="overviewBtn" title="نمای کلی اسلایدها">نمای کلی</button><button id="fullscreenBtn" title="تمام‌صفحه">⛶</button></div>
+</header>
+<main class="stage">
+ <div class="orbit orbit-one"><i></i></div><div class="orbit orbit-two"><i></i></div>
+ <section class="slide-shell">
+   <div class="slide-glow"></div>
+   <div class="slide-content" id="slideContent"></div>
+   <div class="slide-footer"><span class="footer-label">PAGE RANK · TRUST RANK</span><span id="slideNum">۰۱</span></div>
+ </section>
+</main>
+<footer class="controls">
+ <button class="nav-btn" id="prev" aria-label="اسلاید قبلی">→</button>
+ <div class="progress-wrap"><div class="progress-track"><div id="progress"></div></div><div class="progress-labels"><span>شروع</span><span id="progressText">۱ از ۴۴</span><span>پایان</span></div></div>
+ <button class="nav-btn primary" id="next" aria-label="اسلاید بعدی">←</button>
+</footer>
+<div class="hint">برای جابه‌جایی از کلیدهای ← و → یا Space استفاده کنید</div>
+<div class="overview" id="overview" aria-hidden="true"><div class="overview-head"><h2>فهرست اسلایدها</h2><button id="closeOverview">✕</button></div><div class="thumb-grid" id="thumbGrid"></div></div>
+<script src="slides-data.js"></script><script src="app.js"></script>
+</body></html>
